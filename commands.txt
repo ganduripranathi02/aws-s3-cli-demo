@@ -1,0 +1,22 @@
+# Step 1: Check AWS CLI version
+aws --version
+
+# Step 2: Configure AWS CLI
+aws configure
+
+# Step 3: Verify identity
+aws sts get-caller-identity
+
+# Step 4: Create two S3 buckets
+aws s3 mb s3://student-bucket1-pranathi --region ap-south-1
+aws s3 mb s3://student-bucket2-pranathi --region ap-south-1
+
+# Step 5: List all S3 buckets
+aws s3 ls
+
+# Step 6: Delete both S3 buckets
+aws s3 rb s3://student-bucket1-pranathi --force
+aws s3 rb s3://student-bucket2-pranathi --force
+
+# Step 7: Confirm deletion
+aws s3 ls
